@@ -1,0 +1,4 @@
+interface:
+  display_name: "TDD Workflow"
+  short_description: "Plan and implement changes with strict test-first evidence"
+  default_prompt: "Use $tdd-skill to plan and implement this change with concise docs and verified TDD."
